@@ -29,6 +29,10 @@ The idea is presented as an aid for people to speed up the folding process and p
 3)	http://www.ijtre.com/images/scripts/20150207115.pdf.
 
 ## Mechanism to fold the cloth-:
+![Fig.1 Method of folding a t shirt.](https://github.com/ahteshamp/cloth-folding-machine/issues/1#issue-356510086)
 
+The above figure shows the idea on how the t shirt machine will fold the t shirt the picture left shows the shirt is placed front to back (shows as the dotted line of color and buttons). The red dotted lines are the parts where the machine fold the t shirt and lastly becoming the one near the right. The folding mechanism is made up of the Arduino UNO board, DC motors which are mounted on the wooden ply which acts the platform in the mechanism on which the cloth to be folded in placed. The mechanism has four steps to perform in order to execute the overall folding of the cloth. 
 
+##Machine design-:
 
+![Fig.2 Gear driven boards.](https://github.com/ahteshamp/cloth-folding-machine/issues/2#issue-356514158)
